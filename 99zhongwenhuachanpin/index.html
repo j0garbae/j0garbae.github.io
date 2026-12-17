@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>99中文化产品_在线观看中文化产品_国产中文化内容平台</title>
+<meta name="description" content="99中文化产品官方网站，提供中文化产品在线观看与内容解析，涵盖影视、动漫、游戏与原创中文内容，界面清晰、观看便捷、更新稳定。">
+<meta name="keywords" content="99中文化产品,在线看,中文化内容,中文影视,国产动漫,游戏汉化">
+<meta name="theme-color" content="#1f6f8b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "99中文化产品",
+  "alternateName": "99中文化",
+  "description": "99中文化产品是一个专注中文化内容在线观看的平台，涵盖影视、动漫、游戏与原创中文内容。",
+  "url": "https://www.example99zh.com/",
+  "slogan": "让中文内容更好看",
+  "foundingDate": "2019-05-18",
+  "areaServed": "CN",
+  "sameAs": "https://www.example99zh.com/about"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#13495c;
+  --brand-light:#3fa9c9;
+  --accent:#e8873a;
+  --accent-soft:#fdf0e3;
+  --ink:#1c2b33;
+  --ink-soft:#4a5f6b;
+  --line:#dbe6ec;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(19,73,92,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo span{color:var(--accent)}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:6px;
+  background:linear-gradient(180deg,var(--brand-light),var(--brand));
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--brand);
+  cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(63,169,201,.28),transparent 46%),
+    radial-gradient(circle at 12% 92%,rgba(232,135,58,.22),transparent 44%),
+    linear-gradient(135deg,#eaf4f8 0%,#f7fbfc 60%,#fdf4ea 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.75rem);
+  line-height:1.3;color:var(--brand-dark);letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:10px;
+  font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;color:var(--brand-dark);margin-bottom:.7rem;letter-spacing:.4px}
+.hero-card ul{list-style:none;display:grid;gap:.55rem}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:.8rem;
+  font-size:.92rem;color:var(--ink-soft);
+  padding-bottom:.5rem;border-bottom:1px dashed var(--line);
+}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li strong{color:var(--brand);font-weight:700;white-space:nowrap}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:46em}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.85rem);color:var(--brand-dark);
+  letter-spacing:.4px;position:relative;padding-left:.95rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;
+  border-radius:3px;background:linear-gradient(180deg,var(--brand-light),var(--accent));
+}
+.section-head p{margin-top:.55rem;color:var(--ink-soft);font-size:.96rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 32px rgba(19,73,92,.14);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.14rem .6rem;border-radius:99px;
+  background:var(--accent-soft);color:#a85a15;font-weight:600;align-self:flex-start;
+}
+.card h3{font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6b8391;margin-top:.2rem;gap:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.2rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.38rem 1rem;border-radius:99px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-empty{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.about-text p{margin-bottom:.9rem;color:var(--ink-soft)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;position:relative;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:11px;height:11px;
+  border-radius:50%;background:var(--brand-light);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.timeline h3{font-size:1.02rem;margin:.15rem 0 .3rem;color:var(--brand-dark)}
+.timeline p{font-size:.92rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eef8fb;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap;
+}
+.cta h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff;margin-bottom:.5rem}
+.cta p{font-size:.95rem;color:#cfe6ee;max-width:36em}
+.cta .btn-ghost{background:var(--accent);border-color:var(--accent);color:#231206;font-weight:700}
+.cta .btn-ghost:hover{background:#f39a50;color:#231206}
+
+/* footer */
+.site-footer{background:#0f333f;color:#b8d2db;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;letter-spacing:.5px}
+.site-footer p{font-size:.9rem;line-height:1.85}
+.site-footer ul{list-style:none;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#b8d2db}
+.site-footer a:hover{color:#78d6f0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fb2bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back top + toast */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f333f;color:#fff;padding:.65rem 1.3rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 20px rgba(19,73,92,.08);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#top" class="logo">99中文化<span>产品</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#featured">精选内容</a>
+      <a href="#works">作品库</a>
+      <a href="#about">平台介绍</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">99中文化产品，让<em>在线看</em>中文内容更简单</h1>
+        <p class="lead">99中文化产品专注中文内容的整理、翻译与呈现，覆盖影视剧集、国产动漫、游戏汉化资料与原创中文短片。平台以清晰的分类、稳定的在线观看体验和持续更新的内容库，为喜欢中文内容的观众提供省心的选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品库</a>
+          <a class="btn btn-ghost" href="#about">了解平台</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>平台速览</h2>
+        <ul>
+          <li><span>中文化作品总量</span><strong>12,800+</strong></li>
+          <li><span>在线观看栏目</span><strong>26 个</strong></li>
+          <li><span>每周内容更新</span><strong>150 部</strong></li>
+          <li><span>中文语种覆盖</span><strong>普通话 / 粤语</strong></li>
+          <li><span>最近更新</span><strong>2026-12-03</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featured-title">本周精选：值得在线看的中文化内容</h2>
+        <p>从剧情、画质到中文字幕完成度，编辑团队每周挑选一批适合在线观看的中文化作品，兼顾口碑与新鲜度。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="影院大银幕放映中的中文剧情影片画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">剧情片</span>
+            <h3>《长夜微光》中文字幕完整版</h3>
+            <p>以城市夜班工作者为主角的现实题材作品，中文对白与字幕同步校正，适合喜欢细腻叙事的观众在线观看。</p>
+            <div class="card-meta">
+              <span>更新于 12-01</span>
+              <button class="like-btn" data-like>👍 1,246</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=720&q=70" alt="国产动画风格插画角色与色彩场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">国产动漫</span>
+            <h3>《山海录·青丘》国漫中文化版</h3>
+            <p>取材传统神话的系列动画，画面与配音均为中文原声，平台上提供分集在线观看与剧情梗概。</p>
+            <div class="card-meta">
+              <span>更新于 11-29</span>
+              <button class="like-btn" data-like>👍 2,018</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=720&q=70" alt="玩家使用中文界面进行游戏操作" loading="lazy">
+          <div class="card-body">
+            <span class="tag">游戏汉化</span>
+            <h3>《星轨叙事》中文补丁解析</h3>
+            <p>整理文本量、术语表与本地化思路，帮助玩家看懂汉化版本，并附中文界面在线预览。</p>
+            <div class="card-meta">
+              <span>更新于 11-27</span>
+              <button class="like-btn" data-like>👍 879</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="works-title">中文化作品库：按类型在线看</h2>
+        <p>点击标签筛选想看的中文化作品类型，所有条目均提供中文标题、简介与在线观看入口说明。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="film">影视剧集</button>
+        <button class="chip" data-filter="anime">国产动漫</button>
+        <button class="chip" data-filter="game">游戏汉化</button>
+        <button class="chip" data-filter="short">原创短片</button>
+      </div>
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-type="film">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=70" alt="中文纪录片中的人物与自然风光镜头" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影视剧集</span>
+            <h3>《河流纪事》中文纪录剧集</h3>
+            <p>沿江拍摄的纪录剧集，普通话旁白与中文字幕齐全，呈现流域生活与季节变化。</p>
+            <div class="card-meta"><span>共 8 集</span><button class="like-btn" data-like>👍 632</button></div>
+          </div>
+        </article>
+        <article class="card" data-type="anime">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=720&q=70" alt="国产动画中的角色设定与中文配音场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">国产动漫</span>
+            <h3>《纸鸢计划》中文化动画</h3>
+            <p>以传统手艺为线索的短篇动画合集，中文配音自然，适合一家人在线观看。</p>
+            <div class="card-meta"><span>共 12 集</span><button class="like-btn" data-like>👍 1,105</button></div>
+          </div>
+        </article>
+        <article class="card" data-type="game">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=720&q=70" alt="游戏手柄与中文界面游戏画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">游戏汉化</span>
+            <h3>《雾港来客》中文化资料集</h3>
+            <p>收集任务对白、道具说明与术语对照，帮助玩家理解中文化版本的表达细节。</p>
+            <div class="card-meta"><span>资料 6 篇</span><button class="like-btn" data-like>👍 497</button></div>
+          </div>
+        </article>
+        <article class="card" data-type="short">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="中文原创短片拍摄现场镜头" loading="lazy">
+          <div class="card-body">
+            <span class="tag">原创短片</span>
+            <h3>《三分钟地铁》中文短片</h3>
+            <p>以通勤为背景的原创短片，中文对白生活化，平台上提供完整在线观看与主创手记。</p>
+            <div class="card-meta"><span>时长 14 分钟</span><button class="like-btn" data-like>👍 388</button></div>
+          </div>
+        </article>
+        <article class="card" data-type="film">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=720&q=70" alt="中文电影放映厅的银幕与观众席" loading="lazy">
+          <div class="card-body">
+            <span class="tag">影视剧集</span>
+            <h3>《老城足音》中文修复版</h3>
+            <p>城市老街题材作品的中文修复版本，字幕重新校对，保留了原声台词的语感。</p>
+            <div class="card-meta"><span>片长 108 分钟</span><button class="like-btn" data-like>👍 720</button></div>
+          </div>
+        </article>
+        <article class="card" data-type="anime">
+          <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=720&q=70" alt="中文动画绘本风格的插画与色彩" loading="lazy">
+          <div class="card-body">
+            <span class="tag">国产动漫</span>
+            <h3>《灯下小馆》中文化动画</h3>
+            <p>以夜市小馆为舞台的日常动画，中文配音注重生活语气，适合轻松在线观看。</p>
+            <div class="card-meta"><span>共 10 集</span><button class="like-btn" data-like>👍 944</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前类型暂无中文化作品，试试其他标签。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="about-title">关于 99中文化产品</h2>
+        <p>我们相信，中文内容的观看体验不仅取决于片源，也取决于整理方式与呈现细节。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>99中文化产品成立于 2019 年，最初只是一个整理中文影视资源信息的小型站点。随着内容增多，团队逐渐把重点放到“看得懂、找得到、愿意看”三件事上：为每部作品补充中文简介，为每集内容标注字幕与音轨信息，为不同观看习惯的用户提供清晰的分类入口。</p>
+          <p>如今平台内容覆盖影视剧集、国产动漫、游戏汉化资料与原创中文短片四大方向。我们不追求内容的简单堆积，而是由编辑团队逐条核对标题、简介与在线观看说明，让中文内容的呈现更规范。对喜欢在线看中文作品的观众来说，这里更像一份持续更新的内容索引。</p>
+          <p>平台的中文化工作还包括术语整理与字幕校对。游戏汉化资料会附上常用术语对照，影视与动漫作品会注明中文字幕版本差异，帮助观众在观看前快速判断是否适合自己。这些细节看起来琐碎，却直接影响一次在线观看的体验。</p>
+        </div>
+        <div class="stats" aria-label="平台数据">
+          <div class="stat"><b>12,800+</b><span>中文化作品条目</span></div>
+          <div class="stat"><b>26</b><span>在线观看栏目</span></div>
+          <div class="stat"><b>150</b><span>每周新增内容</span></div>
+          <div class="stat"><b>7 年</b><span>中文化内容整理经验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">中文化动态与内容资讯</h2>
+        <p>记录平台更新节奏与中文化内容领域的新变化，帮助你了解最近有哪些作品值得在线看。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>十二月中文内容专题上线</h3>
+          <p>本月专题围绕“冬日与城市”展开，收录 18 部中文化影视与动画作品，并上线冬季观看清单，方便按主题在线看。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-21">2026-11-21</time>
+          <h3>游戏汉化资料库扩充术语条目</h3>
+          <p>新增 320 条中文化术语对照，覆盖角色称谓、道具说明与任务提示，方便玩家在阅读汉化资料时保持理解一致。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>国产动漫中文字幕校对完成</h3>
+          <p>《纸鸢计划》与《灯下小馆》完成第一轮中文字幕校对，修正口语化表达与专有名词，提升在线观看的连贯感。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-27">2026-10-27</time>
+          <h3>原创中文短片征集结果公布</h3>
+          <p>本期共收到 64 部投稿，入选 9 部作品将陆续上线，题材涵盖通勤、手艺与家庭日常，均可在线观看。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于中文化作品在线观看与内容整理的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">平台的中文化作品可以直接在线看吗？</button>
+        <div class="faq-a"><p>作品页会标注在线观看入口说明与可观看范围。多数条目提供中文简介、字幕版本与更新状态，方便先判断内容是否合适，再选择观看方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中文字幕和中文配音有什么区别？</button>
+        <div class="faq-a"><p>中文字幕保留原声，适合关注语气与表演的观众；中文配音则替换为普通话或粤语音轨。平台会在作品信息中分别注明，方便按习惯选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">游戏汉化资料包含哪些内容？</button>
+        <div class="faq-a"><p>通常包括术语对照、界面文本说明与任务对白整理，部分作品附带中文化版本差异说明，帮助玩家理解汉化表达而不是只做字面替换。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容多久更新一次？</button>
+        <div class="faq-a"><p>平台每周固定整理一批中文化作品更新信息，平均每周约 150 条，遇到专题或剧集集中上线时会增加更新频次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈内容问题？</button>
+        <div class="faq-a"><p>可通过页面底部的联系邮箱提交问题，注明作品名称与具体描述。编辑团队会在工作日核对条目信息并更新说明。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">加入 99中文化产品的内容共建</h2>
+          <p>如果你熟悉中文内容的整理、字幕校对或游戏汉化资料编写，欢迎与我们联系。我们持续招募内容编辑与作品推荐人，一起把在线看中文内容的体验做得更清楚。</p>
+        </div>
+        <button class="btn btn-ghost" id="copyLink">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>99中文化产品</h3>
+        <p>专注中文化内容的整理与在线观看指引，覆盖影视剧集、国产动漫、游戏汉化资料与原创中文短片，让中文内容的观看与检索更清晰。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#featured">本周精选</a></li>
+          <li><a href="#works">中文化作品库</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>邮箱：hello@example99zh.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>内容更新：每周持续整理</li>
+          <li>站点语言：简体中文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019–2026 99中文化产品 · 中文化内容在线观看指引</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var num=parseInt(btn.textContent.replace(/[^\d]/g,''),10)||0;
+      num=liked?num+1:Math.max(0,num-1);
+      btn.textContent='👍 '+num.toLocaleString();
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  /* 作品类型筛选 */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=document.querySelectorAll('#workGrid .card');
+  var empty=document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-type')===f);
+        card.style.display=match?'flex':'none';
+        if(match)shown++;
+      });
+      empty.style.display=shown?'none':'block';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('本站链接已复制，欢迎分享');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
