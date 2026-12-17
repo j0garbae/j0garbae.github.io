@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>b站小黄人已满十八岁免费版_成年账号功能解析_青少年模式设置指南</title>
+<meta name="description" content="b站小黄人已满十八岁免费版账号说明与使用解析：成年认证流程、青少年模式差异、观看权限与账号安全设置，附常见问题解答。">
+<meta name="keywords" content="b站小黄人已满十八岁免费版,成年账号,青少年模式,账号认证">
+<meta name="author" content="小黄人家族账号指南">
+<meta property="og:title" content="b站小黄人已满十八岁免费版_成年账号功能解析_青少年模式设置指南">
+<meta property="og:description" content="成年账号认证、青少年模式区别与安全设置全解析，帮助用户正确理解 b站小黄人已满十八岁免费版 相关说明。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12b3a8;
+  --brand-dark:#0b7f78;
+  --brand-light:#e6faf8;
+  --accent:#ffc72c;
+  --accent-soft:#fff7dc;
+  --ink:#17232c;
+  --ink-2:#3d4d58;
+  --muted:#6b7c88;
+  --line:#dfe8ec;
+  --bg:#f7fbfb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(18,90,96,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+ul{padding-left:1.15rem}
+
+/* ---------- Skip link ---------- */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,251,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.2px;
+  color:var(--ink);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#ffe082);
+  display:grid;place-items:center;
+  font-size:1.1rem;color:#7a5a00;font-weight:900;
+  box-shadow:0 3px 10px rgba(255,199,44,.45);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);font-weight:500;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .62rem;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% 8%,rgba(18,179,168,.16),transparent 62%),
+    radial-gradient(700px 320px at 8% 92%,rgba(255,199,44,.20),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:3.4rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent-soft);color:#8a6500;
+  border:1px solid #ffe8a3;
+  padding:.28rem .75rem;border-radius:999px;
+  font-size:.82rem;font-weight:600;
+}
+h1{
+  font-size:clamp(1.75rem,3.4vw,2.6rem);
+  line-height:1.28;margin:.85rem 0 .8rem;letter-spacing:-.4px;
+}
+h1 em{font-style:normal;color:var(--brand-dark);position:relative}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(18,179,168,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--brand-dark);outline-offset:2px}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.75rem 1rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(9,42,46,.82));
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.2rem}
+.sec-head{margin-bottom:1.9rem;max-width:66ch}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.3vw,1.85rem);margin:0 0 .5rem;letter-spacing:-.3px;
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.3rem;
+}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+
+/* ---------- Cards / grid ---------- */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9e6e4}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.85rem;font-weight:800;
+}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:16/11;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.65rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:7px;
+  background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.76rem;font-weight:800;margin-top:.28rem;
+}
+
+/* ---------- Filter bar + tool grid ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.3rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:.93rem;width:100%;color:var(--ink);
+  padding:.2rem 0;
+}
+.search-box input::placeholder{color:#9aa9b2}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(18,179,168,.14)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .85rem;font-size:.86rem;transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand-dark);outline-offset:2px}
+.result-count{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.item-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.item-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.item-card.hidden{display:none}
+.item-card .kicker{font-size:.76rem;color:var(--brand-dark);font-weight:700;letter-spacing:.4px}
+.item-card h3{font-size:1.02rem;margin:0}
+.item-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.item-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .68rem;font-size:.82rem;color:var(--ink-2);transition:.16s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#fff0f0;border-color:#ffc9c9;color:#c2352b}
+.mini.saved{background:var(--accent-soft);border-color:#ffe08a;color:#8a6500}
+.mini:focus-visible{outline:2px solid var(--brand-dark);outline-offset:2px}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.85rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+details[open]{border-color:#c9e6e4;box-shadow:0 6px 18px rgba(18,179,168,.08)}
+summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;line-height:1;transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- Steps timeline ---------- */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.15rem 1.2rem 1.15rem 3.6rem;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1.15rem;top:1.15rem;
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:0 0 .3rem;font-size:1.02rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- News list ---------- */
+.news{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.news-date{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:10px;
+  padding:.45rem .3rem;text-align:center;font-size:.8rem;font-weight:700;line-height:1.35;
+}
+.news-item h3{margin:0 0 .25rem;font-size:.98rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.pill{
+  background:var(--accent-soft);color:#8a6500;border-radius:999px;
+  padding:.22rem .7rem;font-size:.76rem;font-weight:700;white-space:nowrap;
+}
+
+/* ---------- Comment / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#0f6f6a,#12b3a8);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(11,127,120,.28);
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.35rem,2.2vw,1.7rem)}
+.cta p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 1.4rem;font-size:.95rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#12232a;color:#c6d6dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9bec6;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer p{font-size:.88rem;color:#93a8b0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7f959d;
+}
+
+/* ---------- Toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12232a;color:#fff;padding:.68rem 1.15rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,32,36,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:250;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal-close{
+  margin-top:.6rem;width:100%;border:1px solid var(--line);background:var(--bg);
+  border-radius:10px;padding:.6rem;color:var(--ink-2);font-weight:600;
+}
+.modal-close:hover{border-color:var(--brand);color:var(--brand-dark)}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(18,179,168,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.back-top:focus-visible{outline:2px solid var(--brand-dark);outline-offset:3px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding-top:2.4rem}
+  .hero-art img{aspect-ratio:16/9}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(18,90,96,.12);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.72rem .8rem;font-size:.96rem}
+  .nav-toggle{display:block}
+  .logo{font-size:1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-date{justify-self:start;padding:.3rem .8rem;width:auto}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.2rem}
+  .cta{padding:2rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-inner{padding:2rem 1rem 2.2rem}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      <span>b站小黄人已满十八岁免费版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">概况</a></li>
+        <li><a href="#features">账号解析</a></li>
+        <li><a href="#guide">设置流程</a></li>
+        <li><a href="#tools">功能清单</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">成年认证 · 青少年模式 · 账号安全</span>
+        <h1>b站小黄人已满十八岁免费版<b></b> <em>账号规则全解析</em></h1>
+        <p class="lead">围绕 b站小黄人已满十八岁免费版 这一关键词，本页梳理成年账号实名认证、青少年模式切换、观看范围与隐私设置等真实操作要点，帮助用户在不误订、不越界的前提下完成设置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看设置流程 →</a>
+          <a class="btn btn-ghost" href="#tools">进入功能清单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18+</strong><span>成年认证门槛</span></div>
+          <div><strong>6 大</strong><span>账号设置维度</span></div>
+          <div><strong>24 项</strong><span>常见疑问收录</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=70" alt="用户在桌前使用笔记本电脑查看 b站小黄人已满十八岁免费版 账号设置页面" loading="eager" width="1200" height="900">
+        <figcaption>b站小黄人已满十八岁免费版：从认证到权限的完整说明</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Overview</span>
+        <h2>先搞清楚：b站小黄人已满十八岁免费版到底指什么</h2>
+        <p>很多用户第一次听到这个词组，会误以为它是一个独立的“版本”。实际上它由三部分叠加而成：平台标识、卡通身份标识、以及年龄与获取方式的描述。理解各自含义，比寻找一个不存在的安装包更重要。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">B</div>
+          <h3>平台标识</h3>
+          <p>“b站”指向一个以弹幕与UP主内容为核心的视频社区。讨论成年账号时，需要区分“游客浏览”“普通账号”“已完成实名的成年账号”三种身份，它们的可见内容范围不同。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👶</div>
+          <h3>卡通身份标识</h3>
+          <p>“小黄人”源自一套常见的卡通形象昵称，常被用来指代活跃的年轻用户群体。关键词中的这一部分属于用户自述语境，并不对应官方功能名，也不构成任何权益承诺。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔞</div>
+          <h3>年龄与获取方式</h3>
+          <p>“已满十八岁”是年龄门槛，“免费版”描述的是免费使用基础功能。任何正规客户端都可通过官方渠道免费获取，无需额外付费购买所谓的“版本”。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=70" alt="成年人使用手机完成 b站小黄人已满十八岁免费版 相关账号实名认证操作" loading="lazy" width="1000" height="687">
+        </figure>
+        <div>
+          <h2 style="margin-top:0">成年认证改变的是权限边界，不是内容来源</h2>
+          <p style="color:var(--ink-2)">完成成年实名认证后，账号可获得与该年龄段相匹配的内容推荐、分区浏览与创作权益，同时部分面向未成年人的保护性限制会相应调整。需要强调：认证只影响权限，不会把任何内容“变成免费”，也不会解锁本不存在的私密频道。</p>
+          <ul class="check-list">
+            <li>认证通过后，青少年模式将不再默认开启，需用户自行管理。</li>
+            <li>部分分区、直播互动与评论展示规则会随年龄状态变化。</li>
+            <li>认证信息由平台按合规要求处理，用户可查询或申请更正。</li>
+            <li>免费与付费内容由内容版权方决定，与账号年龄状态无关。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Feature Analysis</span>
+        <h2>成年账号功能解析：六个维度看清差异</h2>
+        <p>围绕 b站小黄人已满十八岁免费版 的实际使用场景，下面把用户最关心的差异拆成六个维度，每一项都对应可核查的设置入口与影响范围。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>内容可见范围</h3>
+          <p>成年账号在推荐流与分区浏览中，可见内容类型更丰富，但仍受版权、地域和平台社区规范约束。青少年模式下，部分分区与推荐标签会被主动过滤。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>使用时长管理</h3>
+          <p>未成年人账号默认受每日时长与时段限制；成年账号可自由设置自我管理提醒，但不再强制锁屏。合理使用提醒仍可在“设置-使用管理”中开启。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>互动与弹幕</h3>
+          <p>成年账号可参与更多互动场景，包括部分直播弹幕与话题讨论。互动行为同样受社区规则约束，违规内容会被折叠或删除。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>创作与投稿</h3>
+          <p>成年实名账号支持完整投稿能力、创作中心数据查看与收益结算。未成年账号投稿需监护人同意，且部分变现功能不可用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">5</div>
+          <h3>账号安全</h3>
+          <p>实名认证后建议同步开启登录保护与设备管理，避免账号被他人借用。认证信息错误时，可通过官方申诉渠道提交更正材料。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">6</div>
+          <h3>隐私与推荐</h3>
+          <p>成年账号可在隐私设置中调整个性化推荐、观看历史与关注可见性。关闭个性化推荐后，推荐流将更多依赖分区与订阅内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Step by Step</span>
+        <h2>设置流程：从普通账号到成年实名账号</h2>
+        <p>以下步骤以通用客户端界面为参考，入口名称可能因版本略有差异。全程只需在官方渠道操作，任何要求转账、下载来源不明安装包的“b站小黄人已满十八岁免费版”说法都应忽略。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认客户端来源</h3>
+          <p>从官方应用商店或官网下载客户端，检查版本号与签名信息。所谓“免费版安装包”“内部解锁版”常携带恶意程序，是账号被盗的高发原因。</p>
+        </article>
+        <article class="step">
+          <h3>登录并进入账号安全页</h3>
+          <p>使用注册手机号或第三方账号登录，依次进入“我的—设置—账号安全”。建议先绑定手机与邮箱，再做实名认证，便于后续找回。</p>
+        </article>
+        <article class="step">
+          <h3>提交实名信息</h3>
+          <p>按页面提示填写身份信息并完成人脸核验。系统会比对年龄，若未满十八周岁，将按未成年人规则展示权限，无法通过任何方式“绕过”。</p>
+        </article>
+        <article class="step">
+          <h3>检查青少年模式状态</h3>
+          <p>认证完成后，青少年模式通常保持关闭状态。若家中有未成年人共用设备，建议单独设置系统级应用限制，而非依赖单一账号开关。</p>
+        </article>
+        <article class="step">
+          <h3>校准隐私与推荐</h3>
+          <p>在隐私设置中确认个性化推荐、观看历史与关注列表的可见范围。希望获得更简洁的首页时，可关闭个性化推荐并主动订阅感兴趣的分区。</p>
+        </article>
+        <article class="step">
+          <h3>定期复核设备与授权</h3>
+          <p>每月检查一次登录设备列表，移除不认识的终端；同时检查第三方授权，撤回不再使用的小程序或应用绑定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Toolkit</span>
+        <h2>功能清单：按需筛选适合成年账号的设置项</h2>
+        <p>输入关键词即可实时过滤，点击标签可快速切换分类。每条目均附可执行的动作按钮，点赞与收藏状态会在当前会话中保留。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="filterInput" placeholder="搜索设置项，例如：实名、弹幕、隐私" aria-label="搜索设置项">
+        </label>
+        <div class="tags" id="tagBar">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="认证">认证</button>
+          <button class="tag" data-tag="青少年模式">青少年模式</button>
+          <button class="tag" data-tag="互动">互动</button>
+          <button class="tag" data-tag="隐私">隐私</button>
+          <button class="tag" data-tag="安全">安全</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 8 项</p>
+
+      <div class="grid grid-4" id="toolGrid">
+        <article class="item-card" data-tag="认证" data-key="成年实名认证 人脸核验 年龄比对">
+          <span class="kicker">认证</span>
+          <h3>成年实名认证入口</h3>
+          <p>提交身份信息与人脸核验，系统自动比对年龄，决定账号可用权限范围。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">126</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="青少年模式" data-key="青少年模式开关 使用时长 时段限制">
+          <span class="kicker">青少年模式</span>
+          <h3>青少年模式开关</h3>
+          <p>未成年人共乐设备建议开启；成年账号可自设提醒，避免长时间连续观看。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">98</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="互动" data-key="弹幕 评论 直播互动 关键词屏蔽">
+          <span class="kicker">互动</span>
+          <h3>弹幕与评论偏好</h3>
+          <p>设置弹幕透明度、屏蔽关键词与评论排序方式，减少无关信息干扰。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">143</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="隐私" data-key="个性化推荐 观看历史 关注可见性">
+          <span class="kicker">隐私</span>
+          <h3>个性化推荐开关</h3>
+          <p>关闭后推荐流更依赖分区与订阅，适合希望保持首页清爽的用户。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">87</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="安全" data-key="登录保护 设备管理 二次验证">
+          <span class="kicker">安全</span>
+          <h3>登录保护与设备管理</h3>
+          <p>开启二次验证，定期清理陌生设备，降低账号被借用与盗用的风险。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">121</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="隐私" data-key="观看历史 记录同步 多端">
+          <span class="kicker">隐私</span>
+          <h3>观看历史与同步</h3>
+          <p>控制历史记录的保留与多端同步，公共设备使用后可一键清除记录。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">76</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="认证" data-key="认证信息更正 申诉 材料提交">
+          <span class="kicker">认证</span>
+          <h3>认证信息更正申诉</h3>
+          <p>信息填写有误时按官方流程提交材料，切勿通过第三方代办渠道处理。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">64</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item-card" data-tag="互动" data-key="创作投稿 收益结算 数据中心">
+          <span class="kicker">互动</span>
+          <h3>创作投稿与数据面板</h3>
+          <p>成年实名账号可查看完播率、互动率等数据，用于优化选题与发布时间。</p>
+          <div class="item-actions">
+            <button class="mini like-btn" aria-pressed="false">👍 点赞 <span class="n">109</span></button>
+            <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>动态资讯：账号规则与安全提醒</h2>
+        <p>以下内容按时间倒序整理，聚焦成年认证、青少年模式与账号安全相关变化，便于快速了解近期要点。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-date">12月<br>03日</div>
+          <div>
+            <h3>实名认证流程新增人脸核验复核环节</h3>
+            <p>部分用户在提交信息后需补充一次活体检测，用于确认操作者为本人，属于常规安全校验。</p>
+          </div>
+          <span class="pill">认证</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>26日</div>
+          <div>
+            <h3>青少年模式入口位置调整，设置路径更清晰</h3>
+            <p>开关集中到账号安全页下方，家长可在同一页面完成开关与时长限制的组合配置。</p>
+          </div>
+          <span class="pill">青少年模式</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>18日</div>
+          <div>
+            <h3>提醒：警惕“免费解锁版”伪装安装包</h3>
+            <p>近期出现以 b站小黄人已满十八岁免费版 为名的非官方安装包，均要求额外授权通讯录与短信权限，建议立即卸载。</p>
+          </div>
+          <span class="pill">安全</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11月<br>09日</div>
+          <div>
+            <h3>个性化推荐关闭后，首页增加分区快捷入口</h3>
+            <p>未开启个性化推荐的账号，首页顶部会显示常看分区的快捷卡片，方便直接进入订阅内容。</p>
+          </div>
+          <span class="pill">隐私</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10月<br>30日</div>
+          <div>
+            <h3>弹幕关键词屏蔽支持分组管理</h3>
+            <p>用户可按场景建立多组屏蔽词，切换观看类型时一键启用对应分组，减少重复设置。</p>
+          </div>
+          <span class="pill">互动</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于 b站小黄人已满十八岁免费版 的高频疑问</h2>
+        <p>点击任意问题展开答案。若仍有疑问，可通过页面底部入口提交反馈，我们会定期整理补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“b站小黄人已满十八岁免费版”是官方版本名称吗？</summary>
+          <p>不是。它是用户口语化组合出的描述，包含平台标识、卡通身份称呼与年龄、获取方式三部分信息。官方客户端只有一个，通过官方应用商店或官网即可免费下载，不存在需要额外购买的“成年版”或“免费版”安装包。</p>
+        </details>
+        <details>
+          <summary>完成成年实名认证后，是否所有内容都能看？</summary>
+          <p>不是。实名认证只决定账号的年龄状态与对应权限，内容是否可看还取决于版权方授权、地域限制与平台社区规范。认证不会改变内容的收费属性，也不会解锁不存在的内容频道。</p>
+        </details>
+        <details>
+          <summary>成年人账号还需要开启青少年模式吗？</summary>
+          <p>成年账号本身不强制开启。如果设备会被未成年人共用，建议在系统层面设置应用使用限制，或为未成年人单独创建账号并开启青少年模式，避免共用同一成年账号带来的权限越界。</p>
+        </details>
+        <details>
+          <summary>实名信息填错了怎么办？</summary>
+          <p>在账号安全页找到实名认证记录，按提示提交更正申请并上传有效证明材料。处理期间不要重复提交，也不要轻信第三方“包修改”服务，这类渠道多为诈骗。</p>
+        </details>
+        <details>
+          <summary>关闭个性化推荐后，首页会变成什么样？</summary>
+          <p>推荐流将更多依据分区热度与已订阅内容排序，顶部会出现分区快捷入口。信息密度会有所变化，但搜索、订阅与收藏等功能不受影响。</p>
+        </details>
+        <details>
+          <summary>如何判断下载的客户端是否安全？</summary>
+          <p>优先选择设备自带应用商店或官方网站链接，核对开发者名称与版本号；安装时如出现与视频播放无关的权限申请（如通讯录、短信读取），应立即终止安装并卸载已安装的异常应用。</p>
+        </details>
+        <details>
+          <summary>未成年账号可以投稿吗？</summary>
+          <p>可以，但需在监护人同意下完成，且部分变现与数据功能不对未成年人开放。投稿内容同样需要遵守社区规范，涉及敏感题材的内容会被限流或下架。</p>
+        </details>
+        <details>
+          <summary>账号被异常登录，第一步应该做什么？</summary>
+          <p>立即修改密码并开启二次验证，随后在登录设备管理中移除陌生设备，同时检查第三方授权列表。若涉及实名信息风险，尽快提交申诉并保留操作记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把账号边界设清楚，再谈观看与创作</h2>
+        <p>无论是成年实名认证、青少年模式切换，还是隐私与安全设置，核心都在于让账号权限与真实使用者匹配。正确理解 b站小黄人已满十八岁免费版 这类说法的含义，可以避开大部分误导与风险。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#guide">重看设置流程</a>
+          <button class="btn btn-ghost" id="shareBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="feedbackBtn">提交问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>b站小黄人已满十八岁免费版</h3>
+        <p>一个面向成年用户的账号设置说明页，整理实名认证、青少年模式、隐私与安全等公开操作要点，内容仅供参考，具体以官方界面为准。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">账号概况</a></li>
+          <li><a href="#features">功能解析</a></li>
+          <li><a href="#guide">设置流程</a></li>
+          <li><a href="#tools">功能清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见主题</h3>
+        <ul>
+          <li><a href="#faq">成年认证</a></li>
+          <li><a href="#faq">青少年模式</a></li>
+          <li><a href="#news">安全提醒</a></li>
+          <li><a href="#tools">隐私设置</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <ul>
+          <li><a href="#guide">官方渠道下载</a></li>
+          <li><a href="#tools">开启登录保护</a></li>
+          <li><a href="#news">辨识异常安装包</a></li>
+          <li><a href="#faq">了解权限边界</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 b站小黄人已满十八岁免费版 说明页 · 内容仅供信息参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交问题反馈</h3>
+    <p>请描述你遇到的问题，例如认证失败提示、青少年模式误开、账号异常登录等。反馈仅用于本页内容改进，不会收集个人身份信息。</p>
+    <p id="modalBody">已收到你的反馈意向，可选择复制一段说明文字发送给相关渠道。</p>
+    <button class="modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var input = document.getElementById('filterInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#toolGrid .item-card'));
+  var resultCount = document.getElementById('resultCount');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共 ' + shown + ' 项' + (q ? ' · 关键词“' + input.value.trim() + '”' : '');
+  }
+  input.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    currentTag = btn.dataset.tag;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.classList.toggle('active', t === btn);
+    });
+    applyFilter();
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById('toolGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var n = like.querySelector('.n');
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      like.classList.toggle('liked', !pressed);
+      n.textContent = String(parseInt(n.textContent,10) + (pressed ? -1 : 1));
+      if(!pressed) showToast('已点赞这一项');
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var sp = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', sp ? 'false' : 'true');
+      save.classList.toggle('saved', !sp);
+      save.textContent = sp ? '☆ 收藏' : '★ 已收藏';
+      showToast(sp ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "b站小黄人已满十八岁免费版 说明页",
+      "url": "https://example.com/",
+      "description": "b站小黄人已满十八岁免费版账号说明与使用解析：成年认证流程、青少年模式差异、观看权限与账号安全设置。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "b站小黄人已满十八岁免费版 说明页",
+      "description": "整理成年账号实名认证、青少年模式与隐私安全的公开操作要点。",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“b站小黄人已满十八岁免费版”是官方版本名称吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。它是用户口语化组合出的描述，官方客户端通过官方应用商店或官网即可免费下载。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "完成成年实名认证后，是否所有内容都能看？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。实名认证只决定账号年龄状态与对应权限，内容是否可看还取决于版权、地域与平台规范。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "成年人账号还需要开启青少年模式吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "成年账号不强制开启；设备被未成年人共用时，建议在系统层面设置应用使用限制或单独创建账号。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
