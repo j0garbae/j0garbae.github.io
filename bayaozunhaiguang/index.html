@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴瑶族女孩光着游泳_海上无脚蹼潜泳与浮潜_巴瑶族水上生活纪实</title>
+<meta name="description" content="走近巴瑶族女孩光着游泳的日常：无脚蹼潜泳、自由浮潜与海上生活纪实，呈现巴瑶女孩在浅海与深蓝之间的成长、潮汐、呼吸与渔猎文化。">
+<meta name="keywords" content="巴瑶族女孩光着游泳,巴瑶族,海上游牧民族,浮潜,潜海,珊瑚礁,水上生活">
+<meta name="author" content="巴瑶海志">
+<meta property="og:title" content="巴瑶族女孩光着游泳｜海上无脚蹼潜泳与浮潜纪实">
+<meta property="og:description" content="记录巴瑶族女孩光着游泳的日常：无脚蹼潜泳、自由浮潜、潮汐作息与珊瑚礁渔猎文化。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.bajau-sea-life.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#0a6f86;
+    --brand-deep:#064a5c;
+    --brand-light:#d8f1f6;
+    --accent:#f08a3c;
+    --accent-deep:#c96b1f;
+    --ink:#152a31;
+    --ink-soft:#41585f;
+    --line:#d7e5e9;
+    --bg:#f4fafb;
+    --bg-alt:#eaf4f7;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(10,111,134,.10);
+    --shadow-hover:0 16px 40px rgba(10,111,134,.18);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--accent-deep);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.93);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand-deep);}
+  .logo-mark{
+    width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand) 0%,#3fb6c9 55%,var(--accent) 130%);
+    display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(10,111,134,.28);
+  }
+  .logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1.6px;}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  .site-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+  .site-nav a{
+    display:block;padding:.5rem .78rem;border-radius:9px;font-size:.93rem;font-weight:600;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  .site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+  .site-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#073f4f 0%,#0a6f86 48%,#1d9bb0 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 82% 18%,rgba(240,138,60,.35),transparent 42%),
+      radial-gradient(circle at 12% 88%,rgba(63,182,201,.45),transparent 48%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+    padding:3.4rem 0 3.8rem;
+  }
+  .hero-tag{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.8px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:0 0 .9rem;font-weight:800;letter-spacing:.4px;}
+  .hero h1 em{font-style:normal;color:#ffd7a8;}
+  .hero p{font-size:clamp(.95rem,1.6vw,1.06rem);color:#e3f6fa;max-width:46ch;margin:0 0 1.6rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.35rem;border-radius:11px;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#3a1d05;box-shadow:0 8px 20px rgba(240,138,60,.34);}
+  .btn-primary:hover{background:#ffa352;transform:translateY(-2px);color:#3a1d05;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff;}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+  .hero-stats div{min-width:88px;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:#ffd7a8;line-height:1.2;}
+  .hero-stats span{font-size:.78rem;color:#c9e9f0;letter-spacing:.5px;}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 52px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.24);}
+  .hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.2;}
+
+  /* ---------- Section base ---------- */
+  section{padding:3.2rem 0;}
+  .section-alt{background:var(--bg-alt);}
+  .section-head{margin-bottom:2rem;max-width:66ch;}
+  .eyebrow{
+    display:inline-block;color:var(--accent-deep);font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+    text-transform:uppercase;margin-bottom:.5rem;
+  }
+  h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep);font-weight:800;}
+  h3{font-size:1.08rem;margin:0 0 .45rem;color:var(--brand-deep);font-weight:700;}
+  .lead{color:var(--ink-soft);margin:0;font-size:1rem;}
+
+  /* ---------- Cards grid ---------- */
+  .grid{display:grid;gap:1.3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b6dfe8;}
+  .card-media{position:relative;overflow:hidden;background:var(--brand-light);}
+  .card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+  .card:hover .card-media img{transform:scale(1.05);}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+  .chip{
+    align-self:flex-start;background:var(--brand-light);color:var(--brand-deep);
+    font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.4px;
+  }
+  .card-meta{display:flex;align-items:center;gap:.8rem;margin-top:.4rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap;}
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+    color:var(--ink-soft);font-size:.8rem;font-weight:600;padding:.3rem .68rem;border-radius:999px;cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s,transform .15s;
+  }
+  .like-btn:hover,.fav-btn:hover{background:var(--brand-light);color:var(--brand-deep);transform:translateY(-1px);}
+  .like-btn.active{background:#ffe9d8;border-color:var(--accent);color:var(--accent-deep);}
+  .fav-btn.active{background:#d8f1f6;border-color:var(--brand);color:var(--brand-deep);}
+
+  /* ---------- Filter bar ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;}
+  .filter-bar button{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.86rem;font-weight:600;
+    padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:.2s;
+  }
+  .filter-bar button:hover{background:var(--brand-light);color:var(--brand-deep);}
+  .filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;}
+  .search-box input{
+    flex:1 1 220px;min-width:0;padding:.62rem .95rem;border:1px solid var(--line);border-radius:11px;
+    font-size:.94rem;color:var(--ink);background:#fff;font-family:inherit;
+  }
+  .search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(10,111,134,.12);}
+  .search-box button{
+    padding:.62rem 1.2rem;border:none;border-radius:11px;background:var(--brand);color:#fff;
+    font-weight:700;font-size:.92rem;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .search-box button:hover{background:var(--brand-deep);}
+  .empty-tip{color:var(--ink-soft);font-size:.92rem;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem;}
+
+  /* ---------- Timeline ---------- */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+  .timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:4px;top:8px;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px rgba(10,111,134,.12);
+  }
+  .timeline time{display:inline-block;font-size:.78rem;font-weight:800;color:var(--accent-deep);letter-spacing:.6px;}
+  .timeline p{margin:.25rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+  /* ---------- Quote / editorial ---------- */
+  .quote-band{
+    background:linear-gradient(120deg,#064a5c,#0a6f86 60%,#1894aa);
+    color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;box-shadow:var(--shadow-hover);
+  }
+  .quote-band blockquote{margin:0;font-size:clamp(1.05rem,2vw,1.34rem);line-height:1.7;font-weight:600;}
+  .quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.86rem;color:#bfeaf2;letter-spacing:.6px;}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:flex;flex-direction:column;gap:.75rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;cursor:pointer;
+    font-size:.98rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-light);}
+  .faq-q .ico{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);
+    display:grid;place-items:center;font-size:1rem;line-height:1;transition:transform .25s,background .2s;}
+  .faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--accent);color:#fff;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-soft);font-size:.93rem;}
+  .faq-item.open .faq-a{max-height:400px;padding-bottom:1.05rem;}
+
+  /* ---------- Newsletter / CTA ---------- */
+  .cta-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;}
+  .cta-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+  .form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .form-row input{flex:1 1 200px;min-width:0;padding:.68rem .95rem;border:1px solid var(--line);border-radius:11px;font-size:.94rem;font-family:inherit;}
+  .form-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(10,111,134,.12);}
+  .form-row button{padding:.68rem 1.3rem;border:none;border-radius:11px;background:var(--accent);color:#3a1d05;font-weight:800;cursor:pointer;font-family:inherit;transition:.2s;}
+  .form-row button:hover{background:#ffa352;}
+  .form-msg{margin-top:.7rem;font-size:.88rem;color:var(--brand-deep);min-height:1.2em;}
+
+  /* ---------- Footer ---------- */
+  .site-footer{background:#063b49;color:#c7e8ef;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.42rem;}
+  .site-footer a{color:#bfe6ef;font-size:.9rem;}
+  .site-footer a:hover{color:#ffd7a8;}
+  .site-footer p{font-size:.9rem;color:#a7d4de;margin:.2rem 0 0;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9ecdd7;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* ---------- Floating controls ---------- */
+  .float-tools{position:fixed;right:1rem;bottom:1.1rem;z-index:70;display:flex;flex-direction:column;gap:.55rem;}
+  .float-btn{
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    font-size:1.05rem;cursor:pointer;box-shadow:0 6px 18px rgba(10,111,134,.2);display:grid;place-items:center;
+    transition:transform .18s,background .2s,opacity .3s;
+  }
+  .float-btn:hover{background:var(--brand-light);transform:translateY(-3px);}
+  #toTop{opacity:0;pointer-events:none;}
+  #toTop.show{opacity:1;pointer-events:auto;}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#063b49;color:#fff;padding:.75rem 1.25rem;border-radius:12px;font-size:.9rem;font-weight:600;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+    .hero-figure{order:-1;max-width:640px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+    .site-nav{display:none;width:100%;}
+    .site-nav.open{display:block;}
+    .site-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .7rem;}
+    .site-nav a{padding:.62rem .8rem;}
+    .header-bar{flex-wrap:wrap;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+    .hero-stats{gap:1.1rem;}
+    .quote-band{padding:1.7rem 1.1rem;border-radius:16px;}
+    .footer-grid{grid-template-columns:1fr;}
+    .float-tools{right:.7rem;bottom:.8rem;}
+  }
+  @media (max-width:480px){
+    .logo{font-size:1rem;}
+    .logo-mark{width:34px;height:34px;font-size:.95rem;}
+    .hero h1{font-size:1.55rem;}
+    .filter-bar button{font-size:.8rem;padding:.38rem .75rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+    .reveal{opacity:1;transform:none;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.bajau-sea-life.example/#website",
+      "url":"https://www.bajau-sea-life.example/",
+      "name":"巴瑶海志",
+      "description":"记录巴瑶族女孩光着游泳的日常：无脚蹼潜泳、自由浮潜、潮汐作息与珊瑚礁渔猎文化。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.bajau-sea-life.example/#org",
+      "name":"巴瑶海志",
+      "alternateName":"巴瑶族水上生活纪实",
+      "url":"https://www.bajau-sea-life.example/",
+      "description":"专注呈现巴瑶族海上游牧民族的游泳方式、潜海技艺与珊瑚礁生活。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"巴瑶族女孩光着游泳为什么不用脚蹼？",
+          "acceptedAnswer":{"@type":"Answer","text":"脚蹼会妨碍浅水礁盘上的细微蹬划，直接赤脚入水能让脚掌感受水流与礁石，配合长期训练形成的闭气与身体流线，更适合短距离反复下潜。"}
+        },
+        {
+          "@type":"Question",
+          "name":"无装备潜泳需要怎样的呼吸训练？",
+          "acceptedAnswer":{"@type":"Answer","text":"从浅水静态闭气与腹式呼吸开始，逐步过渡到短距离横潜，再练习下潜、沿礁平行移动与安全上升，全程需有同伴看护。"}
+        },
+        {
+          "@type":"Question",
+          "name":"游客应该如何尊重当地海上生活？",
+          "acceptedAnswer":{"@type":"Answer","text":"拍摄前征得同意，不追逐不围堵，不触碰珊瑚与海草，不投喂，不在水域遗留垃圾，把观赏距离留给彼此。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="巴瑶族女孩光着游泳 首页">
+      <span class="logo-mark" aria-hidden="true">巴</span>
+      <span>巴瑶族女孩光着游泳<small>BAJAU SEA JOURNAL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">海上日常</a></li>
+        <li><a href="#skills">潜泳技艺</a></li>
+        <li><a href="#diary">潮汐手记</a></li>
+        <li><a href="#gallery">影像档案</a></li>
+        <li><a href="#guide">出行须知</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">海上游牧 · 无脚蹼潜泳 · 珊瑚礁生活</span>
+        <h1 id="heroTitle">巴瑶族女孩<em>光着游泳</em>：没有脚蹼的深蓝日常</h1>
+        <p>在菲律宾与马来西亚之间那片被称为“海上吉普赛人”的水域，巴瑶族女孩光着游泳并不是表演，而是从学会走路起就融进身体的一种生活方式——赤脚入水、闭气下潜、贴着礁盘呼吸。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#skills">读懂潜泳技艺</a>
+          <a class="btn btn-ghost" href="#gallery">翻看影像档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7</strong><span>岁起赤脚入水</span></div>
+          <div><strong>60s+</strong><span>日常闭气记录</span></div>
+          <div><strong>3m–8m</strong><span>常用渔猎深度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=70" alt="巴瑶族女孩光着游泳，赤脚在清澈浅海中贴着珊瑚礁下潜的身影" loading="eager" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" class="reveal" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sea Nomad Life</span>
+        <h2 id="storyTitle">巴瑶族女孩光着游泳，是一种怎样的海上日常</h2>
+        <p class="lead">清晨潮水退到礁盘边缘，木栈道下还留着昨夜的水汽。女孩们把长发束成一道弧线，赤脚踩过被浪磨圆的木板，纵身跳进通透的浅海——没有泳镜，没有脚蹼，只有一口气和熟悉的潮汐。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳时在木屋旁的浅海水中漂浮" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">清晨</span>
+            <h3>潮水退下去，孩子先跳下去</h3>
+            <p>退潮时的礁盘水浅、能见度高，女孩们在这里练习蹬水与转身。光线斜射进水里，能看到鱼群贴着沙面游动，她们不必浮出水面，就能一路跟着游。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1559825481-12a05cc00344?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳潜到珊瑚礁附近寻找贝类" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">正午</span>
+            <h3>贴着礁盘，一次次短距离下潜</h3>
+            <p>水下作业往往不是一次深潜，而是几十次两三米的短潜。脚掌直接蹬水，能感知涌流方向，身体贴近礁石时更容易停住，捡起贝类再顺势上浮。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=70" alt="日落时巴瑶族女孩光着游泳回到高脚木屋边" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">黄昏</span>
+            <h3>浪声低下来，回家的路在水里</h3>
+            <p>日头偏西，水面被染成橙金色。她们从礁盘游回高脚屋，手里拎着一天的收获，脚掌在水下轻轻一蹬，身体便滑出很远。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section-alt reveal" aria-labelledby="skillsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Breath &amp; Technique</span>
+        <h2 id="skillsTitle">无脚蹼潜泳的三项核心技艺</h2>
+        <p class="lead">巴瑶族女孩光着游泳的动作看似随性，实则是呼吸、身体姿态与水深判断的长期磨合。她们很少用夸张的打腿，而是把力量藏在脚掌与核心之间。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">呼吸</span>
+            <h3>先学会慢，再学会久</h3>
+            <p>浅水静态闭气是必修课。女孩们从数十秒开始，逐步延长到一分钟以上。真正的关键不在于憋，而在于入水前的一次缓慢深呼与彻底放松，让心率自然下降。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">姿态</span>
+            <h3>流线型身体，减少阻力</h3>
+            <p>头颈与脊柱保持一条线，手臂贴紧身体或前伸，脚掌在水下做小幅度的蹬划。没有脚蹼的反作用力，身体要更依赖核心稳定，才能在礁盘间灵活转向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">判断</span>
+            <h3>读懂水色与流向</h3>
+            <p>水面颜色深浅、浪花走向、礁石缺口，都是天然的导航。女孩们下潜前会先观察几秒，判断哪里水深、哪里能借涌流省力，这也是无装备潜泳最实用的经验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">安全</span>
+            <h3>永远有同伴在水面</h3>
+            <p>再熟练的潜泳者也不会独自下潜。海上的默认规则是：一个人下水，至少一个人在水面看护，浮出时能第一时间被看见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="diary" class="reveal" aria-labelledby="diaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Tide Diary</span>
+        <h2 id="diaryTitle">潮汐手记：从一月的珊瑚到十二月的季风</h2>
+        <p class="lead">海上生活由潮汐与季风推动。以下记录依照这一年里巴瑶族女孩光着游泳的时节变化整理，呈现水下世界如何随月份改变颜色与节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-01-18">一月 · 珊瑚最清透的时节</time>
+          <p>季风减弱，海水能见度达到一年中的高点。女孩们会在清晨结伴游向礁盘外缘，海草随涌流轻摆，脚掌下是完整的珊瑚群落。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-09">四月 · 退大潮与贝类丰收</time>
+          <p>大潮退到最低位，礁盘露出浅滩。这是捡拾贝类与海参的窗口期，巴瑶族女孩光着游泳在极浅的水中前进，几乎不用换气。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-22">七月 · 西南季风与涌浪</time>
+          <p>风浪变大，水面浑浊。下潜次数减少，重心转向修补渔具与整理晾晒。女孩们改在木屋背风一侧的浅湾练习短潜。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-15">十月 · 洄游鱼群经过礁盘</time>
+          <p>水温回落，成群小鱼回到礁石缝隙。水下能见度恢复，潜泳者贴着外侧斜面等待，靠静默与耐心完成渔猎。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">十二月 · 浪平与夜潜练习</time>
+          <p>年底潮水温和，夜间的浅海泛着微光。夜潜对无装备者来说是一次考验，必须依靠记忆中的礁盘形状与同伴的灯光节奏行动。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gallery" class="section-alt reveal" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Photo Archive</span>
+        <h2 id="galleryTitle">影像档案：按主题筛选的海上瞬间</h2>
+        <p class="lead">所有影像聚焦巴瑶族女孩光着游泳的真实状态。可以按主题筛选，也可以直接搜索关键词，页面会即时反馈匹配结果。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="gallerySearch">搜索影像主题</label>
+        <input id="gallerySearch" type="search" placeholder="搜索：浮潜、浅海、珊瑚、季风、木屋…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="主题筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="shallow" aria-pressed="false">浅海练习</button>
+        <button type="button" data-filter="reef" aria-pressed="false">珊瑚礁潜海</button>
+        <button type="button" data-filter="home" aria-pressed="false">木屋与家</button>
+        <button type="button" data-filter="monsoon" aria-pressed="false">季风季节</button>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>暂时没有匹配的影像，换个关键词试试，比如“珊瑚”或“浮潜”。</p>
+
+      <div class="grid grid-3" id="galleryGrid">
+        <article class="card" data-cat="shallow" data-key="浅海 练习 赤脚 女孩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳在浅海练习蹬水，水面波光清晰" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">浅海练习</span>
+            <h3>浅海的第一口气</h3>
+            <p>水深及腰的礁盘内侧，是孩子们最先熟悉的地方。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="128">128</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="reef" data-key="珊瑚 礁盘 下潜 浮潜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳贴着珊瑚礁下潜拍摄的水下视角" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">珊瑚礁潜海</span>
+            <h3>与礁石平行的那条线</h3>
+            <p>不触碰珊瑚，是这片水域里不成文的规矩。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="214">214</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="木屋 高脚屋 回家 黄昏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳后回到海上高脚木屋，夕阳下的栈桥" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">木屋与家</span>
+            <h3>木屋下的那片水</h3>
+            <p>家就建在水上，门槛外三米就是练习场。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="176">176</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="monsoon" data-key="季风 涌浪 浑浊 岸边">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=700&q=70" alt="季风季节浪涌拍打浅滩，巴瑶族女孩光着游泳改在背风浅湾活动" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">季风季节</span>
+            <h3>风起时的浅湾</h3>
+            <p>浪太大就换地方，海从不勉强谁。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="92">92</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="reef" data-key="浮潜 鱼群 水下 光线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560275619-4cc5fa59d3ae?auto=format&fit=crop&w=700&q=70" alt="巴瑶族女孩光着游泳穿过鱼群，水下光线穿透水面" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">珊瑚礁潜海</span>
+            <h3>穿过鱼群的一瞬</h3>
+            <p>不追、不围，鱼群自然会让出一条路。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="241">241</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shallow" data-key="闭气 潮汐 晨光 木栈道">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="晨光中的浅海，巴瑶族女孩光着游泳沿着木栈道跳入水中" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <span class="chip">浅海练习</span>
+            <h3>跳下去之前的三秒</h3>
+            <p>先看水色，再听浪声，然后才起跳。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♥ 喜欢 <b data-count="158">158</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" aria-label="海上生活摘录">
+    <div class="wrap">
+      <div class="quote-band">
+        <blockquote>“我们不是在水里游泳，我们是在水里生活。潮水什么时候来、什么时候走，我们的身体比钟表更清楚。”</blockquote>
+        <cite>—— 巴瑶族女孩光着游泳记录 · 潮汐手记摘录</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="section-alt reveal" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Visitor Notes</span>
+        <h2 id="guideTitle">出行须知：如何安静地看见这片水域</h2>
+        <p class="lead">看见巴瑶族女孩光着游泳的画面，最需要的是克制。以下要点帮助旅行者读懂当地节奏，也把水域留给真正生活在这里的人。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">拍摄礼仪</span>
+            <h3>先问一句，再举起相机</h3>
+            <p>拍摄前征得同意，不追逐、不围堵、不从水下方向直接上举镜头。孩子在水里是放松状态，突然的靠近会打断呼吸节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">珊瑚保护</span>
+            <h3>脚蹼与手都不要碰礁石</h3>
+            <p>珊瑚生长极慢，一次蹬踏可能毁掉多年生长。浮潜时保持身体水平，与礁盘保持一臂以上距离，不站、不抓、不踩。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">垃圾带走</span>
+            <h3>水上没有垃圾桶</h3>
+            <p>所有物品随船带走，包括看似可降解的果皮。海上的漂浮物会被鱼群误食，也会缠住珊瑚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">装备选择</span>
+            <h3>轻装备，短时间</h3>
+            <p>浮潜面镜与呼吸管足够，不必携带长脚蹼在浅礁区活动。每次下水控制在二十分钟内，让身体重新熟悉水面呼吸。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Q &amp; A</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p class="lead">关于巴瑶族女孩光着游泳，读者最常问到的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巴瑶族女孩光着游泳为什么不用脚蹼？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>脚蹼在浅礁区反而碍事。礁盘起伏大、缝隙多，赤脚能让脚掌感受水流与礁石，做小幅蹬划时也更灵活。长期训练形成的闭气能力与身体流线，弥补了装备上的差距。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">无装备潜泳需要怎样的呼吸训练？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从浅水静态闭气与腹式呼吸开始，逐步过渡到短距离横潜，再练习下潜、沿礁平行移动与安全上升。任何阶段都需要有同伴在水面看护，绝不在疲惫时强行延长闭气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">游客应该如何尊重当地海上生活？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>拍摄前征得同意，不追逐不围堵，不触碰珊瑚与海草，不投喂，不在水域遗留垃圾。观赏时保持距离，把生活空间完整地留给当地居民。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一年中什么时候最适合观察清澈水域？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般在一月前后与十月前后，季风转换、涌浪减弱，能见度更稳定。具体仍需结合当地潮汐表与天气，退潮前后的浅海光线最通透。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt reveal" aria-labelledby="ctaTitle">
+    <div class="wrap cta-grid">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow">Sea Letter</span>
+        <h2 id="ctaTitle">订阅潮汐简报</h2>
+        <p class="lead">每月一封，记录巴瑶族女孩光着游泳的海上日常、礁盘影像与潮汐观察笔记。内容不多，但都来自水面之下。</p>
+      </div>
+      <div class="cta-card">
+        <form id="subscribeForm" novalidate>
+          <label class="sr-only" for="subEmail">电子邮箱</label>
+          <div class="form-row">
+            <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" required>
+            <button type="submit">订阅</button>
+          </div>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>巴瑶族女孩光着游泳</h3>
+        <p>专注呈现巴瑶族海上游牧民族的游泳方式、无脚蹼潜泳技艺与珊瑚礁生活。我们只做安静、克制的记录。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#story">海上日常</a></li>
+          <li><a href="#skills">潜泳技艺</a></li>
+          <li><a href="#diary">潮汐手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影像与须知</h3>
+        <ul>
+          <li><a href="#gallery">影像档案</a></li>
+          <li><a href="#guide">出行须知</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#story">巴瑶族文化</a></li>
+          <li><a href="#diary">潮汐简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 巴瑶海志 · 巴瑶族女孩光着游泳记录</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" type="button" id="copyLink" aria-label="复制本页链接" title="复制本页链接">⧉</button>
+  <button class="float-btn" type="button" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.innerHTML = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768) {
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.innerHTML = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制，欢迎分享'); }
+    catch(e) { showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    updateActiveNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Active nav highlight ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActiveNav(){
+    var pos = window.scrollY + 130;
+    var current = null;
+    sections.forEach(function(sec){
+      if (sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+    if (current) {
+      var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + current.id; });
+      if (link) link.setAttribute('aria-current','true');
+    }
+  }
+
+  /* ---------- Gallery filter + search ---------- */
+  var grid = document.getElementById('galleryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-bar button'));
+  var searchInput = document.getElementById('gallerySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = !q || key.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if (!searchInput.value.trim()) showToast('已显示全部影像');
+    else showToast('已按关键词筛选影像');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Likes & favorites ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var countEl = likeBtn.querySelector('b');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var active = likeBtn.classList.toggle('active');
+      likeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      countEl.textContent = active ? n + 1 : n - 1;
+      likeBtn.textContent = '';
+      likeBtn.appendChild(document.createTextNode('♥ 喜欢 '));
+      var b = document.createElement('b');
+      b.textContent = countEl.textContent;
+      likeBtn.appendChild(b);
+      if (active) showToast('已点赞，感谢你的喜欢');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if (favBtn) {
+      var favActive = favBtn.classList.toggle('active');
+      favBtn.setAttribute('aria-pressed', favActive ? 'true' : 'false');
+      favBtn.textContent = favActive ? '★ 已收藏' : '☆ 收藏';
+      showToast(favActive ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if (!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('subEmail');
+  var msg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      msg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      msg.style.color = '#b6481a';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，下一封潮汐简报将发送到 ' + v;
+    msg.style.color = '';
+    email.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Init ---------- */
+  applyFilter();
+  updateActiveNav();
+})();
+</script>
+</body>
+  </html>
